@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WolfBank Dashboard</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen">
+
+        <!-- MENU -->
+        <aside class="bg-white w-24 shadow-md">
+
+            <div class="flex flex-col items-center py-6">
+
+                <h1 class="logo text-2xl font-bold text-amber-700 mb-10">
+                    WB
+                </h1>
+
+                <div class="flex flex-col gap-8 text-2xl">
+
+                    <div class="menu-icon">🏠</div>
+                    <div class="menu-icon">👤</div>
+                    <div class="menu-icon">💳</div>
+                    <div class="menu-icon">📊</div>
+                    <div class="menu-icon">⚙️</div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+        <main class="flex-1 p-6">
+
+            <h1 class="titulo text-3xl font-bold mb-6">
+                Resumo das Medidas
+            </h1>
+
+            <!-- CARDS -->
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div class="card saldo bg-white rounded-2xl shadow p-6">
+
+                    <h2 class="text-xl font-bold">
+                        Sua Conta
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Fundos disponíveis
+                    </p>
+
+                    <h3 class="text-4xl font-bold mt-2">
+                        R$ 1.500,00
+                    </h3>
+
+                    <div class="flex gap-2 mt-6">
+
+                        <button class="botao bg-amber-700 text-white px-4 py-2 rounded-lg">
+                            Transferência
+                        </button>
+
+                        <button class="botao border px-4 py-2 rounded-lg">
+                            Histórico
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="card bg-white rounded-2xl shadow p-6">
+
+                    <h2 class="text-xl font-bold">
+                        Despesas Fixas
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Reembolso do empréstimo
+                    </p>
+
+                    <h3 class="text-4xl font-bold mt-4">
+                        R$ 45,00
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <!-- GRÁFICO -->
+            <div class="card bg-white rounded-2xl shadow p-6 mt-6">
+
+                <h2 class="text-xl font-bold mb-6">
+                    Resumo Mensal
+                </h2>
+
+                <div class="flex justify-around items-end h-64">
+
+                    <div class="barra-container">
+                        <div class="barra barra1"></div>
+                        <span>Jan</span>
+                    </div>
+
+                    <div class="barra-container">
+                        <div class="barra barra2"></div>
+                        <span>Fev</span>
+                    </div>
+
+                    <div class="barra-container">
+                        <div class="barra barra3"></div>
+                        <span>Mar</span>
+                    </div>
+
+                    <div class="barra-container">
+                        <div class="barra barra4"></div>
+                        <span>Abr</span>
+                    </div>
+
+                    <div class="barra-container">
+                        <div class="barra barra5"></div>
+                        <span>Mai</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CONTAS -->
+            <h2 class="text-2xl font-bold mt-8 mb-4">
+                Minhas Contas
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div class="card bg-white rounded-2xl shadow p-6">
+
+                    <h3 class="font-bold">
+                        Cartão Principal
+                    </h3>
+
+                    <p class="text-gray-500">
+                        Fundos disponíveis
+                    </p>
+
+                    <h2 class="text-3xl font-bold mt-2">
+                        R$ 1.500,00
+                    </h2>
+
+                </div>
+
+                <div class="card bg-white rounded-2xl shadow p-6">
+
+                    <h3 class="font-bold">
+                        Conta Poupança
+                    </h3>
+
+                    <p class="text-gray-500">
+                        Fundos disponíveis
+                    </p>
+
+                    <h2 class="text-3xl font-bold mt-2">
+                        R$ 2.752,99
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </main>
+
+        <!-- DESPESAS -->
+        <section class="w-80 bg-white shadow-md p-6 hidden lg:block">
+
+            <h2 class="text-2xl font-bold mb-6">
+                Despesas
+            </h2>
+
+            <div class="space-y-4">
+
+                <div class="card bg-gray-100 rounded-xl p-4 flex justify-between">
+                    <span>Netflix</span>
+                    <strong>R$ 19,99</strong>
+                </div>
+
+                <div class="card bg-gray-100 rounded-xl p-4 flex justify-between">
+                    <span>Internet</span>
+                    <strong>R$ 89,90</strong>
+                </div>
+
+                <div class="card bg-gray-100 rounded-xl p-4 flex justify-between">
+                    <span>Energia</span>
+                    <strong>R$ 135,00</strong>
+                </div>
+
+                <div class="card bg-gray-100 rounded-xl p-4 flex justify-between">
+                    <span>Mercado</span>
+                    <strong>R$ 688,90</strong>
+                </div>
+
+                <div class="card bg-gray-100 rounded-xl p-4 flex justify-between">
+                    <span>Academia</span>
+                    <strong>R$ 89,99</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
+

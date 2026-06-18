@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    animation: aparecer 1s ease;
+}
+
+/* Fade ao abrir o site */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Card flutuando */
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+/* Botões */
+.botao {
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    transform: scale(1.08);
+}
+
+/* Ícones do menu */
+.menu-icon {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.menu-icon:hover {
+    transform: scale(1.25);
+}
+
+/* Animação suave no saldo */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.saldo {
+    animation: pulse 3s infinite;
+}
